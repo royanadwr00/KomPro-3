@@ -1,7 +1,7 @@
 public class soal5 {
     public static void main (String[] args) {
 
-        boolean anggota = false;
+        boolean anggota = true;
         boolean bayar = false;
 
         if (anggota) {
